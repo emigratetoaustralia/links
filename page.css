@@ -1,0 +1,21 @@
+/* Only what this page adds to ea.css. */
+html { background: var(--bg-page); }
+body { margin: 0; }
+[hidden] { display: none !important; }
+.cover { display: block; width: 100%; height: clamp(170px, 26vw, 300px); object-fit: cover; object-position: 58% 100%; }
+.page { max-width: 560px; margin: 0 auto; padding: 0 var(--space-4) var(--space-7); }
+header { display: grid; justify-items: center; gap: var(--space-2); text-align: center; }
+.logo { margin-top: -52px; border: 4px solid var(--bg-page); border-radius: var(--radius-pill); background: var(--white); }
+.ea-lead { max-width: 34ch; text-wrap: balance; }
+#links, #fallback { display: grid; gap: var(--space-3); margin-top: var(--space-5); }
+#links h2 { margin-top: var(--space-4); }
+.link { display: flex; align-items: center; gap: var(--space-4); min-height: 68px; padding: var(--space-3) var(--space-4); border: 2px solid var(--border-control); border-radius: var(--radius-lg); background: var(--bg-surface); color: var(--fg-primary); font-weight: 600; line-height: 1.35; text-decoration: none; }
+.link:hover { background: var(--bg-inset); }
+.link span { flex: 1; min-width: 0; }
+.link small { text-wrap: pretty; display: block; margin-top: 2px; font-size: 14px; font-weight: 400; color: var(--fg-secondary); }
+.link .ea-icon:first-child { width: 24px; height: 24px; color: var(--accent-text); }
+.link .go { color: var(--fg-tertiary); }
+.link--main { border-color: transparent; background: var(--accent); color: var(--fg-on-accent); font-size: 18px; }
+.link--main:hover { background: var(--accent-hover); }
+.link--main small, .link--main .ea-icon:first-child, .link--main .go { color: inherit; }
+noscript .link { margin-top: var(--space-3); }

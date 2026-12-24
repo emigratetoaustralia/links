@@ -1,0 +1,31 @@
+{
+  "featured": {
+    "title": "Вземи безплатния наръчник",
+    "note": "Нужен ти е само безплатен профил в Patreon.",
+    "url": "https://www.patreon.com/posts/159263823?collection=2184394"
+  },
+  "groups": [
+    {
+      "heading": "Гледай и чети",
+      "links": [
+        { "icon": "video", "title": "Видеа в YouTube", "note": "Как се живее и работи в Австралия", "url": "https://www.youtube.com/@EmigrateToAustralia" },
+        { "icon": "people", "title": "Статии в Patreon", "note": "По-подробно, отколкото във видеата", "url": "https://www.patreon.com/emigratetoaustralia" },
+        { "icon": "article", "title": "Блогът", "note": "Визи, работа и ежедневие", "url": "https://www.emigratetoaustralia.info" }
+      ]
+    },
+    {
+      "heading": "Подготви се",
+      "links": [
+        { "icon": "check", "title": "Стартов пакет", "note": "План за първите 30 дни в Пърт", "url": "https://www.patreon.com/posts/158550273" },
+        { "icon": "pin", "title": "Квартали в Пърт", "note": "Намери квартал според бюджета си", "url": "https://www.patreon.com/posts/perth-suburb-za-159034245" },
+        { "icon": "money", "title": "Бюджет Пърт", "note": "Колко струва животът тук", "url": "https://bit.ly/e2a-budget", "show": false }
+      ]
+    },
+    {
+      "heading": "Имаш въпрос за виза?",
+      "links": [
+        { "icon": "calendar", "title": "Консултация с миграционен агент", "note": "Лазар Петканчин, MARN 1688444. Партньорска връзка.", "url": "https://www.emigratetoaustralia.info/p/migration-agents-for-australia.html" }
+      ]
+    }
+  ]
+}
