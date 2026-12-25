@@ -8,6 +8,7 @@ One page with all channel links. The buttons come from `links.json`.
 2. Change the text between the quotes:
    - `title` - the button text
    - `note` - the small line under it (optional)
+   - `id` - short English name for the click counter, for example `blog` (keep it the same)
    - `url` - must start with `https://`
    - `icon` - book, video, people, article, chat, check, pin, money, calendar or link
    - `"show": false` - hides a button without deleting it

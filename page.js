@@ -28,6 +28,7 @@ function button(link, main = false) {
   const text = document.createElement('span');
   a.className = main ? 'link link--main' : 'link';
   a.href = link.url;
+  a.addEventListener('click', () => window.goatcounter?.count?.({ path: `links-${link.id || link.title}`, title: link.title, event: true }));
   text.append(link.title);
   if (link.note) {
     const note = document.createElement('small');
